@@ -70,7 +70,7 @@ Analyze the provided news content/image and return your verdict in the JSON form
         ]
 
         completion = client.chat.completions.create(
-            model="llama-3.2-90b-vision-preview",
+            model="meta-llama/llama-4-maverick-17b-128e-instruct",
             messages=messages,
             temperature=0,  # 0 creativity for more consistent results
             max_completion_tokens=1024,
@@ -103,3 +103,4 @@ Analyze the provided news content/image and return your verdict in the JSON form
 
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Error during verification: {e}")
+
